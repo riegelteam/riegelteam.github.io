@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Riegel Pilot: Testpersonen gesucht</title>
+<meta name="claude:search" content="Eine dunkle, sachliche Bewerbungsseite für den Pilot einer Spar-App. Sie erklärt kurz, worum es geht, was Testpersonen bekommen und tun, beantwortet häufige Fragen und führt mit einem grossen Knopf zum Bewerbungsformular. Eine Landingpage mit Tresor-Illustration im Handy.">
+<meta name="description" content="Riegel ist ein Spar-Tresor fürs Handy gegen Spontankäufe. Für den Pilot suchen wir 30 Testpersonen ab 18. Vier Wochen, anonym, CHF 20 Gutschein als Dankeschön.">
+<meta property="og:title" content="Riegel Pilot: 30 Testpersonen gesucht">
+<meta property="og:description" content="Spar-Tresor fürs Handy gegen Spontankäufe. Vier Wochen testen, anonym, ab 18. Als Dank: CHF 20 Gutschein.">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: ruhig, sachlich, vertrauenswürdig – wie eine gute Bank-Seite, nicht wie ein Gewinnspiel
+   IDEA: ein Tresor-Riegel, der zuschnappt
+   PICTURE: Handy mit runder Tresortür, deren Riegel beim Laden einrastet
+   COLOUR and TYPE: Schwarz #0b0b0b, Blau #5aafe6, Grau; Unbounded für Titel, Inter für Text
+   LAYOUT: eine Spalte auf dem Handy, Titel + Bild nebeneinander ab 900px, grosser Knopf immer erreichbar */
+:root{color-scheme:dark;--bg:#0b0b0b;--panel:#141416;--panel2:#1b1b1e;--line:#26262a;--ink:#f3f3f4;--mut:#a4a4ab;--blue:#5aafe6;--blue2:#2f7fc0;--deep:#0d2236;
+--disp:"Unbounded","Arial Black",system-ui,sans-serif;--body:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--blue)}
+.in{max-width:1120px;margin:0 auto;padding:0 max(5vw,18px)}
+header{padding:22px 0}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-family:var(--disp);font-weight:700;font-size:22px;letter-spacing:.04em;text-decoration:none;color:var(--ink)}
+.logo span{color:#8a8a8f}
+.logo sup{font-family:var(--body);font-size:10px;color:var(--mut);margin-left:2px}
+.pill{font-size:13px;font-weight:600;color:var(--blue);border:1px solid #23415a;background:#0e1a24;border-radius:99px;padding:6px 12px;white-space:nowrap}
+.hero{position:relative;padding:18px 0 56px;background:radial-gradient(70% 60% at 80% 30%,rgba(90,175,230,.16),transparent 70%)}
+.hero .in{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+h1{font-family:var(--disp);font-weight:700;font-size:clamp(32px,5.2vw,52px);line-height:1.05;margin:0 0 18px;text-wrap:balance;letter-spacing:-.01em}
+.lead{font-size:18px;color:#cfcfd4;max-width:34em;margin:0 0 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:16px 28px;border-radius:16px;background:var(--blue);color:#06121c;font-weight:700;font-size:18px;text-decoration:none;box-shadow:0 10px 30px rgba(90,175,230,.25);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 14px 36px rgba(90,175,230,.35)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn svg{width:20px;height:20px}
+.sub{font-size:14px;color:var(--mut);margin-top:12px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin:26px 0 0;padding:0;list-style:none;font-size:14px;color:#cfcfd4}
+.trust li{display:flex;align-items:center;gap:8px}
+.trust li::before{content:"";width:16px;height:16px;flex:none;border-radius:50%;background:#12324a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.9' fill='none' stroke='%235aafe6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.art{position:relative;aspect-ratio:4/5;max-height:520px;justify-self:center;width:100%}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+#bolt{transform:translateX(-70px);animation:lock .9s cubic-bezier(.5,1.6,.5,1) .5s forwards}
+#glow{opacity:0;animation:glow .6s ease 1.25s forwards}
+@keyframes lock{to{transform:translateX(0)}}
+@keyframes glow{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){#bolt{animation:none;transform:none}#glow{animation:none;opacity:1}.btn{transition:none}}
+section{padding:64px 0;border-top:1px solid #18181b}
+h2{font-family:var(--disp);font-weight:600;font-size:clamp(24px,3.2vw,32px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+.intro{color:var(--mut);max-width:40em;margin:0 0 32px;font-size:17px}
+.problem{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.problem>div{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}
+.problem b{display:block;font-size:17px;margin-bottom:4px}
+.problem p{margin:0;color:var(--mut);font-size:15px}
+.get{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:14px}
+.get>div{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.get .main{background:linear-gradient(160deg,#10263a,#141416 70%);border-color:#24435c}
+.get .big{font-family:var(--disp);font-size:40px;font-weight:700;color:var(--blue);line-height:1;margin-bottom:10px;white-space:nowrap}
+.get b{display:block;font-size:17px;margin-bottom:4px}
+.get p{margin:0;color:var(--mut);font-size:15px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0;max-width:720px}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:16px;position:relative;padding-bottom:26px}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:21px;top:44px;bottom:0;width:2px;background:#23415a}
+.steps .n{width:44px;height:44px;border-radius:50%;background:#0e1a24;border:2px solid var(--blue);color:var(--blue);font-weight:700;display:flex;align-items:center;justify-content:center}
+.steps b{display:block;font-size:17px;padding-top:9px}
+.steps p{margin:2px 0 0;color:var(--mut);font-size:15px}
+.steps .t{font-size:13px;color:var(--blue);font-weight:600;margin-left:6px;white-space:nowrap}
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.box h3{margin:0 0 10px;font-size:17px}
+.box ul{margin:0;padding-left:20px;color:#cfcfd4}
+.box li{margin:6px 0}
+.box.no{background:#121214}
+.box.no ul{color:var(--mut)}
+.faq{max-width:780px;display:grid;gap:10px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:16px}
+summary{list-style:none;cursor:pointer;padding:18px 54px 18px 20px;font-weight:600;font-size:16px;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:22px;top:50%;width:10px;height:10px;border-right:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+details>div{padding:0 20px 18px;color:#cfcfd4;font-size:15px}
+details>div p{margin:0 0 10px}
+.terms{max-width:780px;margin-top:18px}
+.terms details>div{font-size:14px;color:var(--mut)}
+.terms details>div p{margin:0 0 12px}
+.cta{text-align:center;background:radial-gradient(60% 80% at 50% 100%,rgba(90,175,230,.18),transparent 70%)}
+.cta h2{margin-bottom:10px}
+.cta .intro{margin:0 auto 26px}
+footer{border-top:1px solid #18181b;padding:28px 0 40px;font-size:13px;color:var(--mut)}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:5;display:none}
+.sticky .btn{width:100%}
+@media (max-width:900px){
+ .hero .in{grid-template-columns:1fr;gap:8px}
+ .art{order:-1;max-height:300px;aspect-ratio:auto;height:300px}
+ .get{grid-template-columns:1fr}
+ .problem{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+ h1{font-size:clamp(30px,8.4vw,38px)}
+ .lead{font-size:17px}
+ .hero .btn{width:100%}
+ .who{grid-template-columns:1fr}
+ section{padding:48px 0}
+ .art{height:250px}
+ .sticky.on{display:block}
+ body{padding-bottom:84px}
+ .pill{font-size:12px}
+}
+</style>
+</head>
+<body>
+
+<header><div class="in">
+  <a class="logo" href="#" aria-label="Riegel">RIE<span>GEL</span><sup>®</sup></a>
+  <span class="pill">Pilotphase · 30 Plätze</span>
+</div></header>
+
+<div class="hero"><div class="in">
+  <div>
+    <h1>Ein Spar-Tresor fürs Handy. Gegen Spontankäufe.</h1>
+    <p class="lead">Riegel hilft, dass Geld beim Sparen bleibt, statt in einem Moment weg zu sein. Bevor Riegel erscheint, testen wir es vier Wochen lang mit 30 Personen ab 18. Machst du mit?</p>
+    <a class="btn go" href="https://forms.gle/SLA5EsgyKoc3wHQE9" data-ort="hero">Jetzt bewerben <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <p class="sub">Dauert etwa 2 Minuten. Ohne Namen, ohne Anmeldung.</p>
+    <ul class="trust">
+      <li>CHF 20 Gutschein als Dank</li>
+      <li>Kein echtes Geld in der App</li>
+      <li>Anonym, kein Abo, keine Kosten</li>
+    </ul>
+  </div>
+  <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <linearGradient id="ph" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2a2f"/><stop offset="1" stop-color="#111114"/></linearGradient>
+        <radialGradient id="door" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#3a3f46"/><stop offset=".7" stop-color="#1d2025"/><stop offset="1" stop-color="#121417"/></radialGradient>
+        <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9e6f0"/><stop offset=".5" stop-color="#8fa3b3"/><stop offset="1" stop-color="#4d5d6a"/></linearGradient>
+        <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#5aafe6" stop-opacity=".45"/><stop offset="1" stop-color="#5aafe6" stop-opacity="0"/></radialGradient>
+        <clipPath id="scr"><rect x="104" y="58" width="192" height="384" rx="26"/></clipPath>
+      </defs>
+      <ellipse cx="200" cy="470" rx="130" ry="14" fill="#000" opacity=".6"/>
+      <circle id="glow" cx="200" cy="250" r="190" fill="url(#halo)"/>
+      <rect x="92" y="40" width="216" height="420" rx="38" fill="url(#ph)" stroke="#3a3a40" stroke-width="2"/>
+      <rect x="104" y="58" width="192" height="384" rx="26" fill="#0b0d10"/>
+      <rect x="170" y="66" width="60" height="16" rx="8" fill="#000"/>
+      <g clip-path="url(#scr)">
+        <circle cx="200" cy="250" r="78" fill="url(#door)" stroke="#4a525c" stroke-width="3"/>
+        <circle cx="200" cy="250" r="62" fill="none" stroke="#2b3138" stroke-width="2"/>
+        <g fill="#5d6873">
+          <circle cx="200" cy="180" r="4"/><circle cx="200" cy="320" r="4"/><circle cx="130" cy="250" r="4"/><circle cx="270" cy="250" r="4"/>
+          <circle cx="150" cy="200" r="4"/><circle cx="250" cy="200" r="4"/><circle cx="150" cy="300" r="4"/><circle cx="250" cy="300" r="4"/>
+        </g>
+        <circle cx="200" cy="250" r="26" fill="#14171b" stroke="#5aafe6" stroke-width="3"/>
+        <g stroke="#5aafe6" stroke-width="3" stroke-linecap="round"><path d="M200 230v40M180 250h40"/></g>
+        <rect x="268" y="236" width="40" height="28" rx="4" fill="#0e1a24" stroke="#23415a" stroke-width="2"/>
+        <g id="bolt"><rect x="226" y="241" width="74" height="18" rx="5" fill="url(#steel)"/><rect x="226" y="241" width="74" height="5" rx="2" fill="#fff" opacity=".35"/></g>
+        <text x="200" y="378" text-anchor="middle" font-family="Unbounded,Arial Black,sans-serif" font-weight="700" font-size="17" fill="#f3f3f4" letter-spacing="1.5">RIE<tspan fill="#8a8a8f">GEL</tspan></text>
+        <rect x="150" y="400" width="100" height="6" rx="3" fill="#26262a"/>
+      </g>
+      <rect x="105" y="59" width="190" height="2" rx="1" fill="#fff" opacity=".06"/>
+    </svg>
+  </div>
+</div></div>
+
+<section id="worum"><div class="in">
+  <h2>Kennst du das?</h2>
+  <p class="intro">Viele wollen sparen. Was dazwischenkommt, sind selten grosse Entscheidungen, sondern kleine Momente.</p>
+  <div class="problem">
+    <div><b>Schnell bestellt</b><p>Ein Klick im Online-Shop, und am Monatsende fragt man sich, wohin das Geld ging.</p></div>
+    <div><b>Nur noch einmal</b><p>Ein In-App-Kauf, eine Runde mehr, ein Deal, der gleich abläuft.</p></div>
+    <div><b>Gute Vorsätze</b><p>Sparen nimmt man sich vor. Dranbleiben ist der schwierige Teil.</p></div>
+  </div>
+  <p class="intro" style="margin:26px 0 0">Genau hier setzt Riegel an. Wie Riegel funktioniert, zeigen wir den Testpersonen im Pilot. Vorher bleibt das vertraulich, weil die App noch nicht veröffentlicht ist.</p>
+</div></section>
+
+<section id="bekommst"><div class="in">
+  <h2>Was du bekommst</h2>
+  <p class="intro">Du hilfst uns, Riegel besser zu machen. Dafür bekommst du etwas zurück.</p>
+  <div class="get">
+    <div class="main"><div class="big">CHF 20</div><b>Gutschein deiner Wahl</b><p>Zum Beispiel Digitec Galaxus, Migros, Coop, Zalando oder App Store. Für jede Testperson, nach dem Pilot per E-Mail.</p></div>
+    <div><b>Früher Zugang</b><p>Du nutzt Riegel, bevor es öffentlich erscheint.</p></div>
+    <div><b>Deine Meinung zählt</b><p>Dein ehrliches Feedback entscheidet mit, wie Riegel am Ende aussieht. Kritik hilft genauso wie Lob.</p></div>
+  </div>
+</div></section>
+
+<section id="ablauf"><div class="in">
+  <h2>So läuft der Pilot</h2>
+  <p class="intro">Kein Aufwand am Stück. Ein paar Minuten pro Woche reichen.</p>
+  <ol class="steps">
+    <li><span class="n">1</span><div><b>Bewerben <span class="t">2 Minuten</span></b><p>Ein paar kurze Fragen, ohne Namen. Wir wählen so aus, dass möglichst verschiedene Menschen dabei sind.</p></div></li>
+    <li><span class="n">2</span><div><b>Zugangscode per E-Mail</b><p>Sobald die Gruppe komplett ist, startet der Pilot (voraussichtlich Januar 2027). Ausgewählte bekommen ihren persönlichen Code.</p></div></li>
+    <li><span class="n">3</span><div><b>Vier Wochen nutzen <span class="t">täglich kurz</span></b><p>Riegel aufs Handy legen und im Alltag ausprobieren. Am besten einmal am Tag kurz reinschauen.</p></div></li>
+    <li><span class="n">4</span><div><b>Kurze Fragen <span class="t">1 Min. pro Woche</span></b><p>Ein Fragebogen am Anfang, einmal pro Woche ein kurzer Check, am Schluss ein paar Abschlussfragen.</p></div></li>
+    <li><span class="n">5</span><div><b>Gutschein erhalten</b><p>Nach dem Pilot schicken wir dir deinen CHF 20 Gutschein per E-Mail.</p></div></li>
+  </ol>
+</div></section>
+
+<section id="wer"><div class="in">
+  <h2>Wer mitmachen kann</h2>
+  <p class="intro">Du musst nichts über Finanzen wissen. Gerade Alltagserfahrung ist wertvoll.</p>
+  <div class="who">
+    <div class="box"><h3>Du passt, wenn du</h3><ul>
+      <li>mindestens 18 Jahre alt bist</li>
+      <li>in der Schweiz wohnst</li>
+      <li>ein iPhone oder Android-Handy hast</li>
+      <li>vier Wochen lang ehrlich mitmachen willst</li>
+    </ul></div>
+    <div class="box no"><h3>Was du nicht brauchst</h3><ul>
+      <li>keine Bankdaten und kein Konto-Login</li>
+      <li>keinen Namen und keine Adresse</li>
+      <li>kein Geld: der Test ist kostenlos, ohne Abo</li>
+      <li>kein Fachwissen</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section id="fragen"><div class="in">
+  <h2>Häufige Fragen</h2>
+  <p class="intro">Etwas fehlt? Schreib uns an <a href="mailto:riegel.team@gmail.com">riegel.team@gmail.com</a>.</p>
+  <div class="faq">
+    <details><summary>Kostet mich das etwas?</summary><div><p>Nein. Der Pilot ist kostenlos, es gibt kein Abo und keine versteckten Kosten. Du bekommst im Gegenteil einen Gutschein über CHF 20.</p></div></details>
+    <details><summary>Muss ich echtes Geld einzahlen oder Bankdaten angeben?</summary><div><p>Nein. Riegel verwahrt kein Geld und ist mit keinem Bankkonto verbunden. Du gibst keine Bankdaten, keine Kartennummer und kein Login an.</p></div></details>
+    <details><summary>Was passiert mit meinen Daten?</summary><div><p>Ausgewertet wird nur unter einem Code, ohne Namen. Deine E-Mail brauchen wir nur für den Zugangscode, höchstens zwei Erinnerungen und den Gutschein. Danach wird sie gelöscht. Keine Werbung, kein Verkauf, keine Weitergabe. Ergebnisse zeigen wir nur zusammengefasst und anonym.</p></div></details>
+    <details><summary>Wann startet der Pilot und wie lange dauert er?</summary><div><p>Er startet, sobald die Gruppe komplett ist, voraussichtlich im Januar 2027. Er dauert 28 Tage ab deinem ersten Login.</p></div></details>
+    <details><summary>Wie wird ausgewählt?</summary><div><p>Wir möchten möglichst verschiedene Menschen dabei haben: verschiedene Altersgruppen, Berufe und Einkommen. Darum fragen wir in der Bewerbung ein paar Eckdaten ab. Wer nicht in die erste Gruppe kommt, landet auf der Warteliste für eine spätere Runde.</p></div></details>
+    <details><summary>Wie viel Zeit brauche ich?</summary><div><p>Ideal ist ein kurzer Blick in die App pro Tag. Dazu kommt etwa eine Minute pro Woche für den Check und ein paar Minuten für die Fragebogen am Anfang und am Ende.</p></div></details>
+    <details><summary>Bekomme ich den Gutschein sicher?</summary><div><p>Ja, jede Testperson, die beim Pilot mitmacht. Er hängt nicht davon ab, ob dir Riegel gefällt. Er entfällt nur bei erkennbar unechter Teilnahme, zum Beispiel erfundenen Einträgen oder mehreren Bewerbungen derselben Person. Versand innerhalb von 30 Tagen nach Pilotende.</p></div></details>
+    <details><summary>Kann ich wieder aussteigen?</summary><div><p>Jederzeit. In der App kannst du den Pilot verlassen und deine Daten selbst löschen.</p></div></details>
+    <details><summary>Warum verratet ihr nicht genau, wie Riegel funktioniert?</summary><div><p>Riegel ist noch nicht veröffentlicht. Darum zeigen wir die Details erst im Pilot und bitten Testpersonen, die App vertraulich zu behandeln. Privat zu erzählen, dass du eine Spar-App testest, ist natürlich erlaubt.</p></div></details>
+    <details><summary>Wer steckt hinter Riegel?</summary><div><p>Ein kleines, unabhängiges Gründungsteam. „Riegel“ ist eine eingetragene Marke in der Schweiz (Nr. 860174). Riegel ist keine Bank und gibt keine Finanzberatung.</p></div></details>
+    <details><summary>Ich habe Probleme mit Glücksspiel oder Schulden.</summary><div><p>Riegel ist kein Hilfsangebot für akute Krisen. Bitte wende dich an eine Fachstelle, zum Beispiel an eine Schuldenberatung in deiner Region oder an <a href="https://www.sos-spielsucht.ch" rel="noopener">SOS Spielsucht</a>.</p></div></details>
+  </div>
+  <div class="terms">
+    <details><summary>Teilnahmebedingungen und Datenschutz lesen</summary><div>
+      <p><b>1. Organisator:</b> Riegel Team (Projekt „Riegel“). Kontakt: riegel.team@gmail.com.</p>
+      <p><b>2. Wer kann mitmachen:</b> jede Person ab 18 Jahren mit Wohnsitz in der Schweiz, eine Bewerbung pro Person. 30 Plätze; ausgewählt wird so, dass möglichst verschiedene Menschen dabei sind. Kein Anspruch auf einen Platz. Wer nicht ausgewählt wird, kommt auf die Warteliste.</p>
+      <p><b>3. Ablauf:</b> 28 Tage ab dem ersten Login. Riegel verwahrt kein Geld und ist mit keinem Bankkonto verbunden. Bank-Funktionen in der App sind nur simuliert. Start-Fragebogen, wöchentlich ein kurzer Check, am Ende ein Abschluss-Fragebogen.</p>
+      <p><b>4. Gutschein:</b> CHF 20, digital, Anbieter nach Wahl, für jede Testperson. Ehrliche, auch negative Antworten sind erwünscht. Bei erkennbar unechter Teilnahme entfällt er. Versand innerhalb von 30 Tagen nach Pilotende per E-Mail, keine Barauszahlung.</p>
+      <p><b>5. Vertraulichkeit:</b> Testversion, Funktionen, Texte und Gestaltung sind vertraulich, bis Riegel öffentlich vorgestellt wird. Testversion und Zugangscode nicht weitergeben, keine Screenshots oder Aufnahmen veröffentlichen, nichts kopieren oder nachbauen. Bei einem Verstoss wird der Zugang gesperrt und der Gutschein entfällt; weitere rechtliche Schritte bleiben vorbehalten.</p>
+      <p><b>6. Datenschutz:</b> Gespeichert werden die Angaben aus der Bewerbung, die E-Mail, die Nutzung der App, Fragebogen-Antworten und Feedback. Ausgewertet wird nur unter einem Code, ohne Namen. Die Daten liegen bei Google (Formular und Tabelle des Organisators, Server evtl. ausserhalb der Schweiz). Kein Tracking für Werbung, keine Weitergabe oder Verkauf. E-Mail-Adressen werden nach dem Gutschein-Versand gelöscht, übrige Rohdaten spätestens 6 Monate nach Pilotende. Auskunft, Berichtigung oder Löschung jederzeit möglich.</p>
+      <p><b>7. Sonstiges:</b> Die Testversion kann Fehler haben. Riegel gibt keine Finanzberatung. Der Pilot kann aus wichtigen Gründen angepasst oder beendet werden; der Gutschein bleibt. Es gilt Schweizer Recht. Die vollständigen Bedingungen stehen auch im Bewerbungsformular.</p>
+    </div></details>
+  </div>
+</div></section>
+
+<section class="cta"><div class="in">
+  <h2>Bereit, Riegel zu testen?</h2>
+  <p class="intro">30 Plätze, vier Wochen, CHF 20 Gutschein. Die Bewerbung dauert etwa 2 Minuten.</p>
+  <a class="btn go" href="https://forms.gle/SLA5EsgyKoc3wHQE9" data-ort="unten">Zur Bewerbung <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</div></section>
+
+<footer><div class="in">
+  <span>Riegel® ist eine eingetragene Marke. © 2026 Riegel Team</span>
+  <span>Kontakt: riegel.team@gmail.com</span>
+</div></footer>
+
+<div class="sticky" id="sticky"><a class="btn go" href="https://forms.gle/SLA5EsgyKoc3wHQE9" data-ort="leiste">Jetzt bewerben</a></div>
+
+<script>
+{
+  /* Zählt Seitenbesuche und Knopf-Klicks im Blatt "Seite" der Pilot-Tabelle (ohne Cookies, ohne persönliche Daten). */
+  const API = "https://script.google.com/macros/s/AKfycbxGpqUOv0XJnHgGEvI4XpOp7K5dTTXeoHzJrwGvlMVZ1CrUKqlToQwdMLXyQfPKLuzu/exec";
+  const q = (new URLSearchParams(location.search).get("q") || "direkt").replace(/[^a-z0-9_-]/gi, "").slice(0, 20) || "direkt";
+  const send = (art, ort) => {
+    const body = JSON.stringify({ action: "seite", art, ort: ort || "", q });
+    try {
+      if (navigator.sendBeacon && navigator.sendBeacon(API, new Blob([body], { type: "text/plain" }))) return;
+      fetch(API, { method: "POST", mode: "no-cors", keepalive: true, headers: { "Content-Type": "text/plain" }, body });
+    } catch (e) {}
+  };
+  let seen = false;
+  try { seen = sessionStorage.getItem("rgSeen") === "1"; sessionStorage.setItem("rgSeen", "1"); } catch (e) {}
+  if (!seen && !/bot|crawl|spider|preview|facebookexternalhit|whatsapp/i.test(navigator.userAgent)) setTimeout(() => send("besuch"), 800);
+  document.querySelectorAll("a.go").forEach(a => a.addEventListener("click", () => send("knopf", a.dataset.ort)));
+  const hero = document.querySelector(".hero .btn"), st = document.getElementById("sticky");
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => st.classList.toggle("on", !e.isIntersecting && e.boundingClientRect.top < 0)));
+    io.observe(hero);
+  }
+}
+</script>
+</body>
+</html>
