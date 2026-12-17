@@ -31,7 +31,7 @@ header .in{display:flex;align-items:center;justify-content:space-between;gap:12p
 .logo span{color:#8a8a8f}
 .logo sup{font-family:var(--body);font-size:10px;color:var(--mut);margin-left:2px}
 .pill{font-size:13px;font-weight:600;color:var(--blue);border:1px solid #23415a;background:#0e1a24;border-radius:99px;padding:6px 12px;white-space:nowrap}
-.hero{position:relative;padding:18px 0 56px;background:radial-gradient(70% 60% at 80% 30%,rgba(90,175,230,.16),transparent 70%)}
+.hero{position:relative;padding:10px 0 48px;background:radial-gradient(70% 60% at 80% 30%,rgba(90,175,230,.16),transparent 70%)}
 .hero .in{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
 h1{font-family:var(--disp);font-weight:700;font-size:clamp(32px,5.2vw,52px);line-height:1.05;margin:0 0 18px;text-wrap:balance;letter-spacing:-.01em}
 .lead{font-size:18px;color:#cfcfd4;max-width:34em;margin:0 0 26px}
@@ -112,6 +112,15 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betwee
  body{padding-bottom:84px}
  .pill{font-size:12px}
 }
+.gift{display:inline-flex;align-items:baseline;gap:10px;background:linear-gradient(160deg,#10263a,#141416 80%);border:1px solid #24435c;border-radius:14px;padding:10px 16px;margin:0 0 22px}
+.gift b{font-family:var(--disp);font-size:26px;color:var(--blue);line-height:1;white-space:nowrap}
+.gift span{font-size:15px;color:#cfcfd4}
+.mini{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.mini li{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px;font-size:15px;color:#cfcfd4}
+.mini b{display:block;color:var(--ink);font-size:16px;margin-bottom:2px}
+.more{padding:40px 0}
+@media (max-width:900px){.mini{grid-template-columns:1fr}}
+@media (max-width:600px){.hero{padding-bottom:36px}.gift b{font-size:22px}}
 </style>
 </head>
 <body>
@@ -124,13 +133,14 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betwee
 <div class="hero"><div class="in">
   <div>
     <h1>Ein Spar-Tresor fürs Handy. Gegen Spontankäufe.</h1>
-    <p class="lead">Riegel hilft, dass Geld beim Sparen bleibt, statt in einem Moment weg zu sein. Bevor Riegel erscheint, testen wir es vier Wochen lang mit 30 Personen ab 18. Machst du mit?</p>
+    <p class="lead">Teste Riegel vier Wochen lang, bevor es erscheint. Gratis, anonym, ab 18.</p>
+    <div class="gift"><b>CHF 20</b><span>Gutschein für jede Testperson</span></div><br>
     <a class="btn go" href="https://forms.gle/SLA5EsgyKoc3wHQE9" data-ort="hero">Jetzt bewerben <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     <p class="sub">Dauert etwa 2 Minuten. Ohne Namen, ohne Anmeldung.</p>
     <ul class="trust">
-      <li>CHF 20 Gutschein als Dank</li>
-      <li>Kein echtes Geld in der App</li>
-      <li>Anonym, kein Abo, keine Kosten</li>
+      <li>Kein echtes Geld, keine Bankdaten</li>
+      <li>Kein Abo, keine Kosten</li>
+      <li>Jederzeit aussteigen</li>
     </ul>
   </div>
   <div class="art" aria-hidden="true">
@@ -166,62 +176,21 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betwee
   </div>
 </div></div>
 
-<section id="worum"><div class="in">
-  <h2>Kennst du das?</h2>
-  <p class="intro">Viele wollen sparen. Was dazwischenkommt, sind selten grosse Entscheidungen, sondern kleine Momente.</p>
-  <div class="problem">
-    <div><b>Schnell bestellt</b><p>Ein Klick im Online-Shop, und am Monatsende fragt man sich, wohin das Geld ging.</p></div>
-    <div><b>Nur noch einmal</b><p>Ein In-App-Kauf, eine Runde mehr, ein Deal, der gleich abläuft.</p></div>
-    <div><b>Gute Vorsätze</b><p>Sparen nimmt man sich vor. Dranbleiben ist der schwierige Teil.</p></div>
-  </div>
-  <p class="intro" style="margin:26px 0 0">Genau hier setzt Riegel an. Wie Riegel funktioniert, zeigen wir den Testpersonen im Pilot. Vorher bleibt das vertraulich, weil die App noch nicht veröffentlicht ist.</p>
+<section class="more"><div class="in">
+  <ul class="mini">
+    <li><b>1. Bewerben</b>2 Minuten, ohne Namen.</li>
+    <li><b>2. Vier Wochen testen</b>Ab Januar, täglich kurz reinschauen.</li>
+    <li><b>3. Gutschein erhalten</b>CHF 20 per E-Mail nach dem Pilot.</li>
+  </ul>
 </div></section>
 
-<section id="bekommst"><div class="in">
-  <h2>Was du bekommst</h2>
-  <p class="intro">Du hilfst uns, Riegel besser zu machen. Dafür bekommst du etwas zurück.</p>
-  <div class="get">
-    <div class="main"><div class="big">CHF 20</div><b>Gutschein deiner Wahl</b><p>Zum Beispiel Digitec Galaxus, Migros, Coop, Zalando oder App Store. Für jede Testperson, nach dem Pilot per E-Mail.</p></div>
-    <div><b>Früher Zugang</b><p>Du nutzt Riegel, bevor es öffentlich erscheint.</p></div>
-    <div><b>Deine Meinung zählt</b><p>Dein ehrliches Feedback entscheidet mit, wie Riegel am Ende aussieht. Kritik hilft genauso wie Lob.</p></div>
-  </div>
-</div></section>
-
-<section id="ablauf"><div class="in">
-  <h2>So läuft der Pilot</h2>
-  <p class="intro">Kein Aufwand am Stück. Ein paar Minuten pro Woche reichen.</p>
-  <ol class="steps">
-    <li><span class="n">1</span><div><b>Bewerben <span class="t">2 Minuten</span></b><p>Ein paar kurze Fragen, ohne Namen. Wir wählen so aus, dass möglichst verschiedene Menschen dabei sind.</p></div></li>
-    <li><span class="n">2</span><div><b>Zugangscode per E-Mail</b><p>Sobald die Gruppe komplett ist, startet der Pilot (voraussichtlich Januar 2027). Ausgewählte bekommen ihren persönlichen Code.</p></div></li>
-    <li><span class="n">3</span><div><b>Vier Wochen nutzen <span class="t">täglich kurz</span></b><p>Riegel aufs Handy legen und im Alltag ausprobieren. Am besten einmal am Tag kurz reinschauen.</p></div></li>
-    <li><span class="n">4</span><div><b>Kurze Fragen <span class="t">1 Min. pro Woche</span></b><p>Ein Fragebogen am Anfang, einmal pro Woche ein kurzer Check, am Schluss ein paar Abschlussfragen.</p></div></li>
-    <li><span class="n">5</span><div><b>Gutschein erhalten</b><p>Nach dem Pilot schicken wir dir deinen CHF 20 Gutschein per E-Mail.</p></div></li>
-  </ol>
-</div></section>
-
-<section id="wer"><div class="in">
-  <h2>Wer mitmachen kann</h2>
-  <p class="intro">Du musst nichts über Finanzen wissen. Gerade Alltagserfahrung ist wertvoll.</p>
-  <div class="who">
-    <div class="box"><h3>Du passt, wenn du</h3><ul>
-      <li>mindestens 18 Jahre alt bist</li>
-      <li>in der Schweiz wohnst</li>
-      <li>ein iPhone oder Android-Handy hast</li>
-      <li>vier Wochen lang ehrlich mitmachen willst</li>
-    </ul></div>
-    <div class="box no"><h3>Was du nicht brauchst</h3><ul>
-      <li>keine Bankdaten und kein Konto-Login</li>
-      <li>keinen Namen und keine Adresse</li>
-      <li>kein Geld: der Test ist kostenlos, ohne Abo</li>
-      <li>kein Fachwissen</li>
-    </ul></div>
-  </div>
-</div></section>
-
-<section id="fragen"><div class="in">
-  <h2>Häufige Fragen</h2>
-  <p class="intro">Etwas fehlt? Schreib uns an <a href="mailto:riegel.team@gmail.com">riegel.team@gmail.com</a>.</p>
+<section id="fragen" class="more"><div class="in">
+  <h2>Mehr wissen?</h2>
+  <p class="intro">Alles Wichtige zum Aufklappen. Fragen an <a href="mailto:riegel.team@gmail.com">riegel.team@gmail.com</a>.</p>
   <div class="faq">
+    <details><summary>Worum geht es bei Riegel?</summary><div><p>Viele wollen sparen. Was dazwischenkommt, sind selten grosse Entscheidungen, sondern kleine Momente: schnell bestellt, nur noch einmal, ein Deal, der gleich abläuft. Genau hier setzt Riegel an. Wie Riegel funktioniert, zeigen wir den Testpersonen im Pilot. Vorher bleibt das vertraulich, weil die App noch nicht veröffentlicht ist.</p></div></details>
+    <details><summary>Wer kann mitmachen?</summary><div><p>Alle ab 18 mit Wohnsitz in der Schweiz und einem iPhone oder Android-Handy, die vier Wochen ehrlich mitmachen wollen. Du brauchst kein Fachwissen, keine Bankdaten, keinen Namen und keine Adresse.</p></div></details>
+    <details><summary>Was bekomme ich?</summary><div><p>Einen CHF 20 Gutschein deiner Wahl (zum Beispiel Digitec Galaxus, Migros, Coop, Zalando oder App Store), frühen Zugang zu Riegel und die Chance, mitzubestimmen, wie die App am Ende aussieht.</p></div></details>
     <details><summary>Kostet mich das etwas?</summary><div><p>Nein. Der Pilot ist kostenlos, es gibt kein Abo und keine versteckten Kosten. Du bekommst im Gegenteil einen Gutschein über CHF 20.</p></div></details>
     <details><summary>Muss ich echtes Geld einzahlen oder Bankdaten angeben?</summary><div><p>Nein. Riegel verwahrt kein Geld und ist mit keinem Bankkonto verbunden. Du gibst keine Bankdaten, keine Kartennummer und kein Login an.</p></div></details>
     <details><summary>Was passiert mit meinen Daten?</summary><div><p>Ausgewertet wird nur unter einem Code, ohne Namen. Deine E-Mail brauchen wir nur für den Zugangscode, höchstens zwei Erinnerungen und den Gutschein. Danach wird sie gelöscht. Keine Werbung, kein Verkauf, keine Weitergabe. Ergebnisse zeigen wir nur zusammengefasst und anonym.</p></div></details>
@@ -247,9 +216,9 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betwee
   </div>
 </div></section>
 
-<section class="cta"><div class="in">
+<section class="cta more"><div class="in">
   <h2>Bereit, Riegel zu testen?</h2>
-  <p class="intro">30 Plätze, vier Wochen, CHF 20 Gutschein. Die Bewerbung dauert etwa 2 Minuten.</p>
+  <p class="intro">Vier Wochen, CHF 20 Gutschein, 2 Minuten Bewerbung.</p>
   <a class="btn go" href="https://forms.gle/SLA5EsgyKoc3wHQE9" data-ort="unten">Zur Bewerbung <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 </div></section>
 
